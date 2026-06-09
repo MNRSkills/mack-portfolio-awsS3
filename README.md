@@ -91,8 +91,8 @@ Under **Permissions** → **Bucket policy**, add a policy that lets anyone read 
       "Sid": "PublicReadGetObject",
       "Effect": "Allow",
       "Principal": "*",
-      "Action": "s3:GetObject",
-      "Resource": "arn:aws:s3:::mack-portfolio-awss3/*"
+      "Action": "",
+      "Resource": ""
     }
   ]
 }
